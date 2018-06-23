@@ -7,6 +7,7 @@
 * Year opened or created date
 * lat/lon
 * total opened per year
+* search by year group by zip and count
 
 <!-- Dutch put your responsibilities in your section -->
 # Dutch
