@@ -1,6 +1,5 @@
 <!-- Dutch put your responsibilities in your section -->
 # Kevin
-## FourSquare
 
 ## Information to Gather from FourSquare
 * Name of coffee shop
