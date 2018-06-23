@@ -1,11 +1,9 @@
-# Team
+# Kevin
+## FourSquare
 
-## Kevin
-* Using foursquare api to gather information
-** jjj
-## Dutch
+# Dutch
 
-## Gary
+# Gary
 
-## John
+# John
 * Configuration Management
