@@ -1,1 +1,1 @@
-side bar
+[Home](https://github.com/jwarlop/Coffee/wiki)
