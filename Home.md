@@ -1,9 +1,10 @@
 Welcome to the Coffee wiki!
-
-
-# Scope of Work
+# Roles
 ## Kevin
 
 ## John
+### Configuration Management(GitHUB)
 
-## 
+## Greg
+
+## Dutch
