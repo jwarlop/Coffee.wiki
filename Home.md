@@ -1,5 +1,7 @@
 # Kevin
-## FourSquare<br>test and test
+## FourSquare<br>
+
+<!--Put your responsibilities in your section -->
 # Dutch
 
 
